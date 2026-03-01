@@ -1,0 +1,5 @@
+{
+  "name": "Ideal Gas Law Simulator",
+  "description": "Interactive visualization of the Ideal Gas Law (PV=nRT) for high school chemistry.",
+  "requestFramePermissions": []
+}
